@@ -28,9 +28,11 @@ Z-Score de Altman (¿mi empresa está quebrando?) · DuPont (descomponer el ROE)
 
 ¿Quieres un capítulo? Abre un issue. ¿Quieres escribirlo? PRs bienvenidos — misma estructura: idea corta, error real, cálculo ejecutable.
 
+Y si un capítulo te evitó un mal rato en un comité, la mejor forma de apoyar el curso es una **⭐ al repo** — así le llega a más gente de tecnología.
+
 ## Quién escribe
 
-[Luis Cáceres](https://luiscaceres.cl) — CFO y CTO en simultáneo, en empresas reales. Los errores de comité de estos capítulos no son teóricos: los he visto (y algunos los he cometido). [LinkedIn](https://www.linkedin.com/in/luis-caceres-cto-cfo) · [GitHub](https://github.com/MITDEVPRO)
+[Luis Cáceres](https://luiscaceres.cl) — CFO y CTO en simultáneo, en empresas reales. Los errores de comité de estos capítulos no son teóricos: los he visto (y algunos los he cometido). [LinkedIn](https://www.linkedin.com/in/luis-caceres-cfo-cto) · [GitHub](https://github.com/MITDEVPRO)
 
 ## Licencia
 
